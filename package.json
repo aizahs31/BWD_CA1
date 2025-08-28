@@ -1,0 +1,20 @@
+{
+  "name": "greenenergy_submission",
+  "version": "1.0.0",
+  "description": "This project contains my setup files for the Green Energy Lab theme, including learning goals, Git basics explanations, knowledge log, and a system test script.",
+  "homepage": "https://github.com/aizahs31/FSWD_CA1#readme",
+  "bugs": {
+    "url": "https://github.com/aizahs31/FSWD_CA1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/aizahs31/FSWD_CA1.git"
+  },
+  "license": "ISC",
+  "author": "Shazia",
+  "type": "commonjs",
+  "main": "system_test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

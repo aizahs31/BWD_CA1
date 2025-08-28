@@ -1,0 +1,4 @@
+Here are my learning goals from backend web development:
+1. Gain deeper understanding of git and GitHub.
+2. Write efficient, clean and modular server code.
+3. Master package managing and learn more about various other packages.
